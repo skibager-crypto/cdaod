@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <script>location.href="https://www.youtube.com/"</script>
+  <meta charset="UTF-8">
+  <title>Мой простой сайт</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    main {
+      padding: 20px;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Добро пожаловать на мой сайт</h1>
+  </header>
+
+  <nav>
+    <a href="#">Главная</a>
+    <a href="#">О нас</a>
+    <a href="#">Контакты</a>
+  </nav>
+
+  <main>
+    <h2>Заголовок</h2>
+    <p>Это пример простого сайта на HTML и CSS.</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Мой сайт</p>
+  </footer>
+
+</body>
+</html>
